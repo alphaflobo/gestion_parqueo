@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+    <record id="view_parqueo_transaccion_list" model="ir.ui.view">
+        <field name="name">parqueo.transaccion.list</field>
+        <field name="model">parqueo.transaccion</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="nombre"/>
+                <field name="auto_id"/>
+                <field name="lugar_id"/>
+                <field name="check_in" optional="hide"/>
+                <field name="check_out" optional="hide"/>
+                <field name="duracion_horas" optional="hide"/>
+                <field name="cantidad"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_parqueo_transaccion_form" model="ir.ui.view">
+        <field name="name">parqueo.transaccion.form</field>
+        <field name="model">parqueo.transaccion</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_checkin" type="object" string="Check-In" modifiers="borrador"/>
+                    <button name="action_checkout" type="object" string="Check-Out" modifiers="ocupado"/>
+                    <field name="estado" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Datos">
+                            <field name="nombre" readonly="1"/>
+                            <field name="auto_id"/>
+                            <field name="lugar_id"/>
+                        </group>
+
+                        <group string="Tiempos">
+                            <field name="check_in"/>
+                            <field name="check_out"/>
+                            <field name="duracion_horas" readonly="1"/>
+                        </group>
+                    </group>
+
+                    <group string="Costo">
+                        <field name="cantidad" readonly="1"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_parqueo_transaccion" model="ir.actions.act_window">
+        <field name="name">Transacciones</field>
+        <field name="res_model">parqueo.transaccion</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

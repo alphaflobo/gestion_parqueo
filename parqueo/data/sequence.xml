@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="seq_parqueo_transaccion" model="ir.sequence">
+        <field name="name">Secuencia Transacción Parqueo</field>
+        <field name="code">parqueo.transaccion</field>
+        <field name="prefix">TRX/</field>
+        <field name="padding">4</field>
+        <field name="number_increment">1</field>
+        <field name="implementation">standard</field>
+    </record>
+</odoo>

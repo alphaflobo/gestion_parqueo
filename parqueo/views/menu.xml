@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Menú raíz -->
+    <menuitem id="menu_parqueo_root"
+              name="Parqueo"
+              sequence="10"
+              groups="parqueo.group_parqueo_propietario,parqueo.group_parqueo_operador"/>
+
+    <menuitem id="menu_parqueo_autos"
+              name="Autos"
+              parent="menu_parqueo_root"
+              action="action_parqueo_auto"
+              groups="parqueo.group_parqueo_operador"/>
+
+    <menuitem id="menu_parqueo_lugares"
+              name="Lugares"
+              parent="menu_parqueo_root"
+              action="action_parqueo_lugar"
+              groups="parqueo.group_parqueo_propietario"/>
+
+    <menuitem id="menu_parqueo_transacciones"
+              name="Transacciones"
+              parent="menu_parqueo_root"
+              action="action_parqueo_transaccion"
+              groups="parqueo.group_parqueo_operador"/>
+
+    <menuitem id="menu_parqueo_configuracion"
+              name="Ajustes"
+              parent="menu_parqueo_root"
+              sequence="99"
+              groups="parqueo.group_parqueo_propietario"/>
+
+    <!-- Usuarios -->
+    <menuitem id="menu_users_management"
+              name="Usuarios"
+              action="base.action_res_users"
+              parent="menu_parqueo_configuracion"
+              groups="parqueo.group_parqueo_propietario"/>
+
+    <!-- Roles -->
+    <menuitem id="menu_roles_management"
+              name="Roles"
+              action="base.action_res_groups"
+              parent="menu_parqueo_configuracion"
+              groups="parqueo.group_parqueo_propietario"/>
+
+</odoo>

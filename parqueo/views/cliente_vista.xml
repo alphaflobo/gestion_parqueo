@@ -1,0 +1,38 @@
+<!-- views/cliente_vista.xml -->
+<odoo>
+    <record id="view_res_partner_list_parqueo" model="ir.ui.view">
+        <field name="name">res.partner.list.parqueo</field>
+        <field name="model">res.partner</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="es_cliente"/>
+                <field name="autos_ids"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_res_partner_form_parqueo" model="ir.ui.view">
+        <field name="name">res.partner.form.parqueo</field>
+        <field name="model">res.partner</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="es_cliente"/>
+                        <field name="autos_ids"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_res_partner_parqueo" model="ir.actions.act_window">
+        <field name="name">Clientes</field>
+        <field name="res_model">res.partner</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_parqueo_clientes" name="Clientes" parent="menu_parqueo_root" action="action_res_partner_parqueo"/>
+</odoo>

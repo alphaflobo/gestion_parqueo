@@ -1,0 +1,13 @@
+<odoo>
+
+    <record id="group_parqueo_propietario" model="res.groups">
+        <field name="name">Parqueo / Propietario</field>
+        <field name="category_id" ref="parqueo.module_category_parqueo"/>
+    </record>
+
+    <record id="group_parqueo_operador" model="res.groups">
+        <field name="name">Parqueo / Operador</field>
+        <field name="category_id" ref="parqueo.module_category_parqueo"/>
+    </record>
+
+</odoo>

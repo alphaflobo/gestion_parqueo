@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+
+access_parqueo_auto_operador,Acceso Autos Operador,model_parqueo_auto,parqueo.group_parqueo_operador,1,1,1,1
+
+access_parqueo_lugar_propietario,Acceso Lugares Propietario,model_parqueo_lugar,parqueo.group_parqueo_propietario,1,1,1,1
+
+access_parqueo_transaccion_operador,Acceso Transacciones Operador,model_parqueo_transaccion,parqueo.group_parqueo_operador,1,1,1,0
+
+access_parqueo_cliente_operador,Acceso Clientes Operador,base.model_res_partner,parqueo.group_parqueo_operador,1,0,0,0
